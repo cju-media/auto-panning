@@ -8,7 +8,7 @@
     <key>CFBundleIconFile</key>
     <string></string>
     <key>CFBundleIdentifier</key>
-    <string>com.StudioAV.AutoPanning</string>
+    <string>com.cjumedia.AutoPanning</string>
     <key>CFBundleName</key>
     <string>Auto Panning</string>
     <key>CFBundleDisplayName</key>
@@ -22,7 +22,7 @@
     <key>CFBundleVersion</key>
     <string>0.0.1</string>
     <key>NSHumanReadableCopyright</key>
-    <string>Studio AV</string>
+    <string>cju-media</string>
     <key>NSHighResolutionCapable</key>
     <true/>
   </dict>
